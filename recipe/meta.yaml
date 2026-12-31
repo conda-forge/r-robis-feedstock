@@ -3,7 +3,7 @@
 
 package:
   name: r-robis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 32c282bca0683788990ff145234191c44e25335871d2da239a7c5bbcd98558a1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
